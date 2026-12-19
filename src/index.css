@@ -125,55 +125,9 @@ h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400
 
 /* ---------- Hero ---------- */
 .hero {
-  --ivory: #f1eadc;
-  --burgundy: #2e0108;
-  position: relative;
   min-height: calc(100vh - var(--header-h));
   min-height: calc(100svh - var(--header-h));
-  display: flex;
-  align-items: center;
-  padding: 4rem 5vw;
-  background: var(--burgundy) url('/hero.jpg') center / cover no-repeat;
-  color: var(--ivory);
-  overflow: hidden;
-}
-.hero-content { position: relative; max-width: 30rem; }
-.hero .eyebrow { color: rgba(241, 234, 220, 0.7); }
-.hero h1 { font-size: clamp(2.6rem, 4.6vw, 4.4rem); line-height: 1.05; margin: 1rem 0 1.25rem; }
-.hero .sub { color: rgba(241, 234, 220, 0.78); font-size: 1.05rem; max-width: 26rem; }
-.hero-ctas { display: flex; gap: 0.9rem; margin-top: 2.25rem; flex-wrap: wrap; }
-
-.btn-ivory { background: var(--ivory); color: var(--burgundy); border-color: var(--ivory); }
-.btn-ghost-ivory { background: transparent; color: var(--ivory); border-color: rgba(241, 234, 220, 0.6); }
-.btn-ghost-ivory:hover { background: var(--ivory); color: var(--burgundy); opacity: 1; }
-
-/* Tablet & phone: text on top, card + glove anchored to the bottom */
-@media (max-width: 1023px) {
-  .hero {
-    align-items: flex-start;
-    text-align: center;
-    justify-content: center;
-    padding-top: 3.5rem;
-    background-size: auto 62%;
-    background-position: center bottom;
-  }
-  .hero::before {
-    content: '';
-    position: absolute; left: 0; right: 0; bottom: 62%;
-    height: 12%;
-    transform: translateY(100%);
-    background: linear-gradient(var(--burgundy), rgba(46, 1, 8, 0));
-  }
-  .hero-content { margin: 0 auto; }
-  .hero .sub { margin: 0 auto; }
-  .hero-ctas { justify-content: center; }
-}
-@media (max-width: 480px) {
-  .hero { background-size: auto 55%; padding-top: 2.5rem; }
-  .hero::before { bottom: 55%; }
-  .hero h1 { font-size: 2.3rem; }
-  .hero .sub { font-size: 0.95rem; }
-  .hero-ctas .btn { padding: 0.85rem 1.2rem; }
+  background: #2e0108 url('/hero.jpg') center / cover no-repeat;
 }
 
 .section { padding: 6rem 5vw; border-top: 1px solid var(--line); }
