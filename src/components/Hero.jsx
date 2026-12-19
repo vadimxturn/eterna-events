@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="hero">
+    <section id="home" className="hero">
       <p className="eyebrow">Weddings · Corporate · Celebrations</p>
       <h1>Events people remember for years.</h1>
       <p className="sub">
