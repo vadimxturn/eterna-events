@@ -1,0 +1,55 @@
+:root {
+  --bg: #14110f;
+  --bg-2: #1d1916;
+  --text: #f3eee7;
+  --muted: #a89f94;
+  --gold: #d4af6a;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+* { box-sizing: border-box; margin: 0; }
+body { line-height: 1.6; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, .logo { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
+
+.header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 5vw; background: rgba(20,17,15,.85); backdrop-filter: blur(8px);
+}
+.logo { font-size: 1.4rem; }
+.logo span { color: var(--gold); }
+.header nav { display: flex; gap: 1.5rem; align-items: center; }
+
+.btn {
+  display: inline-block; padding: .85rem 1.6rem; border-radius: 999px;
+  background: var(--gold); color: var(--bg); font-weight: 600; border: 0;
+  cursor: pointer; font-size: 1rem; transition: transform .15s, opacity .15s;
+}
+.btn:hover { transform: translateY(-1px); opacity: .92; }
+.btn-small { padding: .5rem 1.1rem; font-size: .9rem; }
+.btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--muted); }
+
+.hero { padding: 18vh 5vw 14vh; max-width: 900px; }
+.eyebrow { color: var(--gold); letter-spacing: .15em; text-transform: uppercase; font-size: .8rem; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.1; margin: 1rem 0; }
+.sub { color: var(--muted); font-size: 1.15rem; max-width: 560px; }
+.hero-ctas { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+
+.section { padding: 6rem 5vw; }
+.section h2 { font-size: 2.2rem; margin-bottom: 2rem; }
+.grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.card { background: var(--bg-2); padding: 1.75rem; border-radius: 16px; border: 1px solid #2a2420; }
+.card h3 { color: var(--gold); margin-bottom: .5rem; font-size: 1.3rem; }
+.card p { color: var(--muted); }
+
+.form { display: grid; gap: .9rem; max-width: 560px; }
+.form input, .form select, .form textarea {
+  background: var(--bg-2); border: 1px solid #2a2420; color: var(--text);
+  padding: .9rem 1rem; border-radius: 10px; font: inherit;
+}
+.form input:focus, .form select:focus, .form textarea:focus { outline: 2px solid var(--gold); }
+.thanks { color: var(--gold); font-size: 1.2rem; }
+
+.footer { padding: 2rem 5vw; color: var(--muted); font-size: .85rem; border-top: 1px solid #2a2420; }
