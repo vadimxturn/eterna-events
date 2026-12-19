@@ -33,22 +33,7 @@ h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
 }
-/* Embossed logo: the PNG is used as a mask, tinted, then lit from the top-left */
-.logo {
-  display: inline-block;
-  filter:
-    drop-shadow(-1px -1px 0 rgba(255, 255, 255, 1))
-    drop-shadow(1px 1.5px 1px rgba(0, 0, 0, 0.35))
-    drop-shadow(0 3px 4px rgba(0, 0, 0, 0.10));
-}
-.logo-emboss {
-  display: block;
-  height: 26px;
-  aspect-ratio: 394 / 96;
-  background: linear-gradient(180deg, #a49b8e, #7f766a);
-  -webkit-mask: url('/eterna-logo.png') center / contain no-repeat;
-          mask: url('/eterna-logo.png') center / contain no-repeat;
-}
+.logo img { height: 24px; width: auto; display: block; }
 
 .nav { display: flex; gap: 2.75rem; }
 .nav a,
