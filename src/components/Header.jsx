@@ -14,7 +14,7 @@ export default function Header() {
     <header className={`header ${open ? 'is-open' : ''}`}>
       <div className="header-inner">
         <a href="#home" className="logo" aria-label="Eterna Events home">
-          <img src="/eterna-logo.png" alt="Eterna" />
+          <span className="logo-emboss" role="img" aria-label="Eterna" />
         </a>
 
         <nav className="nav" aria-label="Main">
